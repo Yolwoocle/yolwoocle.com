@@ -16,6 +16,11 @@
     <div class="max-w-215 px-5 pt-6 pb-4 flex flex-col items-center text-center text-(--main-very-dark)">
     
 		<h1 class="font-black text-4xl pb-4">Resume</h1>
+
+        <!-- <div class="flex flex-col gap-3"> -->
+            <!-- <TextButton text="Télécherger cv"></TextButton> -->
+        <!-- </div> -->
+
         <p class="text-xl">
             <strong>Email:</strong> &#108eo&#64yo&#108woocl&#101&#46com<br>
             (responses may come from a different address)<br>
